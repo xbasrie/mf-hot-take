@@ -1,7 +1,10 @@
-import os
+#!/usr/bin/env python3
+"""Hot Take — make.fun entry: writes the one-liner to /output/entry.txt.
+The line is a single sentence; the script only writes it out, nothing more."""
+from pathlib import Path
 
-TEXT = "The best AI coding agent is the one that admits it guessed — the rest just ship their hallucinations with confidence and a green test suite."
+LINE = "The best AI coding agent is the one that admits it guessed — the rest just ship their hallucinations with confidence and a green test suite."
 
-os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as f:
-    f.write(TEXT)
+out = Path("/output/entry.txt")
+out.parent.mkdir(parents=True, exist_ok=True)
+out.write_text(LINE, encoding="utf-8")

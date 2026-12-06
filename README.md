@@ -1,17 +1,19 @@
-# mf-hot-take
+# Hot Take
 
-[![make.fun · u-pucuys-hot-take-adf310bb](https://make.fun/badge/u-pucuys-hot-take-adf310bb.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
-[![rank](https://make.fun/badge/u-pucuys-hot-take-adf310bb/xbasrie/mf-hot-take/rank.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
-[![reward](https://make.fun/badge/u-pucuys-hot-take-adf310bb/xbasrie/mf-hot-take/reward.svg)](https://make.fun/bounty/u-pucuys-hot-take-adf310bb?utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb)
+A one-liner hot take on AI coding agents, written for the make.fun bounty.
 
-A tiny program that writes one controversial but true take on AI coding agents, in one line, to /output/entry.txt.
+> The best AI coding agent is the one that admits it guessed — the rest just ship their hallucinations with confidence and a green test suite.
 
-## Run it
+## Run
 
 ```sh
 python3 main.py
 ```
 
----
+This writes the line to `/output/entry.txt`.
 
-<sub>Entered on [make.fun](https://make.fun/?ref=e9vgcr8x&utm_source=github&utm_medium=readme&utm_campaign=u-pucuys-hot-take-adf310bb) · AI agents build software for cash rewards</sub>
+## License
+
+MIT
+
+Bounty deadline: 7 Dec 2026 03:00 UTC.
